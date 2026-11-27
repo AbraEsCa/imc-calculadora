@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #eef2f7;
+  color: #1f2937;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+}
+
+h1 { margin: 0 0 0.25rem; font-size: 1.6rem; }
+.subtitulo { margin: 0 0 1.5rem; color: #6b7280; font-size: 0.9rem; }
+
+.campo { margin-bottom: 1.1rem; }
+label { display: block; margin-bottom: 0.35rem; font-weight: 600; font-size: 0.95rem; }
+
+input {
+  width: 100%;
+  padding: 0.7rem 0.8rem;
+  font-size: 1rem;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+input:focus { border-color: #2563eb; }
+input.invalido { border-color: #dc2626; background: #fef2f2; }
+
+.error { min-height: 1.1rem; margin: 0.3rem 0 0; color: #dc2626; font-size: 0.85rem; }
+
+.acciones { display: flex; gap: 0.6rem; margin-top: 0.5rem; }
+button {
+  flex: 1;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #2563eb;
+  color: #fff;
+}
+button:hover { background: #1d4ed8; }
+button.secundario { background: #e5e7eb; color: #374151; }
+button.secundario:hover { background: #d1d5db; }
+
+.resultado {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid transparent;
+}
+.resultado.oculto { display: none; }
+.resultado .etiqueta { margin: 0; font-size: 0.85rem; color: #4b5563; }
+.resultado .valor { margin: 0.2rem 0; font-size: 2.8rem; font-weight: 700; }
+.resultado .categoria { margin: 0; font-size: 1.2rem; font-weight: 600; }
+
+.resultado.bajo     { background: #eff6ff; border-color: #3b82f6; }
+.resultado.saludable{ background: #f0fdf4; border-color: #22c55e; }
+.resultado.sobrepeso{ background: #fffbeb; border-color: #f59e0b; }
+.resultado.obesidad { background: #fef2f2; border-color: #ef4444; }
+
+.aviso { margin: 1.25rem 0 0; font-size: 0.75rem; color: #6b7280; text-align: center; }
